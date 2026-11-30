@@ -107,6 +107,7 @@
 | [1046-last-stone-weight](https://github.com/utkarshkhasgiwale/leetcode/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/utkarshkhasgiwale/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/utkarshkhasgiwale/leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/utkarshkhasgiwale/leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1710-maximum-units-on-a-truck](https://github.com/utkarshkhasgiwale/leetcode/tree/master/1710-maximum-units-on-a-truck) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/utkarshkhasgiwale/leetcode/tree/master/2226-maximum-candies-allocated-to-k-children) |
 ## Binary Search
@@ -240,6 +241,7 @@
 | [0692-top-k-frequent-words](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0767-reorganize-string) |
 | [0917-reverse-only-letters](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0917-reverse-only-letters) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/utkarshkhasgiwale/leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1768-merge-strings-alternately](https://github.com/utkarshkhasgiwale/leetcode/tree/master/1768-merge-strings-alternately) |
 ## Trie
 |  |
