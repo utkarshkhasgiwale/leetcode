@@ -47,6 +47,7 @@
 | [0905-sort-array-by-parity](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0917-reverse-only-letters](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0917-reverse-only-letters) |
 | [0922-sort-array-by-parity-ii](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0922-sort-array-by-parity-ii) |
+| [1768-merge-strings-alternately](https://github.com/utkarshkhasgiwale/leetcode/tree/master/1768-merge-strings-alternately) |
 ## Math
 |  |
 | ------- |
@@ -239,6 +240,7 @@
 | [0692-top-k-frequent-words](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0767-reorganize-string) |
 | [0917-reverse-only-letters](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0917-reverse-only-letters) |
+| [1768-merge-strings-alternately](https://github.com/utkarshkhasgiwale/leetcode/tree/master/1768-merge-strings-alternately) |
 ## Trie
 |  |
 | ------- |
