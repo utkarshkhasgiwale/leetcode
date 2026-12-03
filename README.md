@@ -28,6 +28,7 @@
 | [0692-top-k-frequent-words](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0767-reorganize-string) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/utkarshkhasgiwale/leetcode/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [2540-minimum-common-value](https://github.com/utkarshkhasgiwale/leetcode/tree/master/2540-minimum-common-value) |
 ## Two Pointers
 |  |
 | ------- |
@@ -48,6 +49,7 @@
 | [0917-reverse-only-letters](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0917-reverse-only-letters) |
 | [0922-sort-array-by-parity-ii](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [1768-merge-strings-alternately](https://github.com/utkarshkhasgiwale/leetcode/tree/master/1768-merge-strings-alternately) |
+| [2540-minimum-common-value](https://github.com/utkarshkhasgiwale/leetcode/tree/master/2540-minimum-common-value) |
 ## Math
 |  |
 | ------- |
@@ -110,6 +112,7 @@
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/utkarshkhasgiwale/leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1710-maximum-units-on-a-truck](https://github.com/utkarshkhasgiwale/leetcode/tree/master/1710-maximum-units-on-a-truck) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/utkarshkhasgiwale/leetcode/tree/master/2226-maximum-candies-allocated-to-k-children) |
+| [2540-minimum-common-value](https://github.com/utkarshkhasgiwale/leetcode/tree/master/2540-minimum-common-value) |
 ## Binary Search
 |  |
 | ------- |
@@ -131,6 +134,7 @@
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/utkarshkhasgiwale/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/utkarshkhasgiwale/leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/utkarshkhasgiwale/leetcode/tree/master/2226-maximum-candies-allocated-to-k-children) |
+| [2540-minimum-common-value](https://github.com/utkarshkhasgiwale/leetcode/tree/master/2540-minimum-common-value) |
 ## Matrix
 |  |
 | ------- |
