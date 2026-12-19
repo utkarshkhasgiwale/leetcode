@@ -35,6 +35,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0141-linked-list-cycle) |
@@ -67,6 +68,7 @@
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
@@ -81,6 +83,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0039-combination-sum](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0047-permutations-ii) |
 | [0074-search-a-2d-matrix](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0074-search-a-2d-matrix) |
@@ -216,6 +219,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0042-trapping-rain-water) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0392-is-subsequence](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0410-split-array-largest-sum) |
@@ -448,6 +452,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/utkarshkhasgiwale/leetcode/tree/master/0042-trapping-rain-water) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/utkarshkhasgiwale/leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Timsort
 |  |
